@@ -1,0 +1,89 @@
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, var(--color-primary), var(--color-accent));
+  color: var(--color-white);
+  text-align: center;
+  padding: var(--space-6) var(--space-2);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.hero h2 {
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--space-2);
+}
+
+.hero p {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-3);
+}
+
+/* Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-3);
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: 10px;
+  padding: var(--space-3);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Botões */
+.button {
+  background: var(--color-secondary);
+  color: var(--color-dark);
+  border: none;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 6px;
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.button:hover {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+ .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 600px;
+  margin: var(--space-5) auto;
+  background: white;
+  padding: var(--space-3);
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: var(--space-2);
+  border: 1px solid var(--color-secondary);
+  border-radius: 8px;
+  font-size: var(--fs-sm);
+  font-family: var(--font-main);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 4px var(--color-accent);
+}
+

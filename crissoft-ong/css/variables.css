@@ -1,0 +1,28 @@
+:root {
+  
+  --color-primary: #2b6cb0;
+  --color-secondary: #0a9396;
+  --color-accent: #ff4081;
+  --color-light: #63b3ed;
+  --color-warning: #ee9b00;
+  --color-danger: #bb3e03;
+  --color-dark: #222;
+  --color-neutral: #f9f9f9;
+
+  
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --fs-xl: 2.5rem;
+  --fs-lg: 1.8rem;
+  --fs-md: 1.2rem;
+  --fs-sm: 1rem;
+  --fs-xs: 0.875rem;
+
+  
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+}
+
